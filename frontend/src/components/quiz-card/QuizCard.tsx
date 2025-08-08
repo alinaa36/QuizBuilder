@@ -2,6 +2,7 @@ import React, { useState, MouseEvent } from "react";
 import styles from "./QuizCard.module.css";
 import Button from "../button/Button";
 import { useNavigate } from "react-router-dom";
+import { deleteQuiz } from "../../api/quiz.api"; // імпорт функції
 
 export interface Quiz {
   id: string;
@@ -22,9 +23,7 @@ export const QuizCard: React.FC<QuizCardProps> = ({
   onDelete,
   onView,
 }) => {
-  const [isHovered, setIsHovered] = useState(false);
-  const [showDeleteBtn, setShowDeleteBtn] = useState(false);
-
+  const [isDeleting, setIsDeleting] = useState(false);
   const navigate = useNavigate();
 
   const formatDate = (dateString: string): string => {
@@ -41,30 +40,36 @@ export const QuizCard: React.FC<QuizCardProps> = ({
     onView(quiz.id);
   };
 
-  const handleDeleteClick = (e: MouseEvent<HTMLButtonElement>) => {
+  const handleDeleteClick = async (e: MouseEvent<HTMLButtonElement>) => {
     e.stopPropagation();
-    onDelete(quiz);
+    if (window.confirm("Are you sure you want to delete this quiz?")) {
+      try {
+        setIsDeleting(true);
+        await deleteQuiz(quiz.id); 
+        onDelete(quiz); 
+      } catch (error) {
+        console.error("Failed to delete quiz:", error);
+        alert("Failed to delete quiz. Please try again.");
+      } finally {
+        setIsDeleting(false);
+      }
+    }
   };
 
   return (
     <div
       className={styles.quizCard}
-      onMouseEnter={() => {
-        setIsHovered(true);
-        setShowDeleteBtn(true);
-      }}
-      onMouseLeave={() => {
-        setIsHovered(false);
-        setShowDeleteBtn(false);
-      }}
+      onMouseEnter={() => {}}
+      onMouseLeave={() => {}}
       onClick={handleCardClick}
     >
       <button
         className={styles.deleteBtn}
         onClick={handleDeleteClick}
         title="Delete quiz"
+        disabled={isDeleting}
       >
-        ×
+        {isDeleting ? "Deleting..." : "×"}
       </button>
 
       <div className={styles.quizCardHeader}>

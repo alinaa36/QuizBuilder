@@ -8,7 +8,7 @@ type ApiCallParams = {
   id?: string | number;
 };
 
-const apiUrl = process.env.REACT_API_URL;
+const apiUrl = process.env.REACT_APP_API_URL;
 
 export async function getQuizzes() {
   try {
@@ -41,7 +41,9 @@ export const getQuizById = async (params: {
     throw new Error("Quiz ID is required");
   }
 
-  return axios
-    .get(`${apiUrl}/quizzes/${params.id}`)
-    .then((res) => res.data);
+  return axios.get(`${apiUrl}/quizzes/${params.id}`).then((res) => res.data);
+};
+
+export const deleteQuiz = async (id: string): Promise<void> => {
+  await axios.delete(`${apiUrl}/quizzes/${id}`);
 };
