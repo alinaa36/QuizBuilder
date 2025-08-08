@@ -2,7 +2,7 @@ import { Body, Controller, Delete, Get, Param, Post } from '@nestjs/common';
 import { QuizService } from '../services/quiz.service';
 import { QuizCreateDto } from '../dto/quiz-create.dto';
 
-@Controller('quiz')
+@Controller('quizzes')
 export class QuizController {
   constructor(private readonly quizService: QuizService) {}
 

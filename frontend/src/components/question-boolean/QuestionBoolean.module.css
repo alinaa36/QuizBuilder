@@ -1,0 +1,32 @@
+.formGroup {
+  margin-bottom: 24px;
+}
+.formLabel {
+  display: block;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.booleanOptions {
+  display: flex;
+  gap: 16px;
+}
+
+.radioOption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: #f3f4f6;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1.5px solid transparent;
+}
+.radioOptionSelected {
+  background: linear-gradient(135deg, #fdf2f8, #fef7e0);
+  border-color: #ec4899;
+  color: #ec4899;
+}

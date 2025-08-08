@@ -13,7 +13,13 @@ export class QuizRepository {
   }
 
   async findAll() {
-    return this.prisma.quiz.findMany();
+    return this.prisma.quiz.findMany({
+      include: {
+        _count: {
+          select: { questions: true },
+        },
+      },
+    });
   }
 
   async findOne(id: string) {

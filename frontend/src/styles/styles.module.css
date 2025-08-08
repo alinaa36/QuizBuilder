@@ -1,0 +1,472 @@
+/* Container */
+
+
+/* Progress */
+.progress {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 32px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f3f4f6;
+}
+.progressBar {
+  height: 4px;
+  background: #f3f4f6;
+  border-radius: 2px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #ec4899, #fbbf24);
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+.progressText {
+  font-size: 0.875rem;
+  color: #6b7280;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Form Section */
+.formSection {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f3f4f6;
+}
+.formGroup {
+  margin-bottom: 24px;
+}
+.formLabel {
+  display: block;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+.formInput {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+.formInput:focus {
+  outline: none;
+  border-color: #ec4899;
+  box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.1);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+.btn-primary {
+  background: #ec4899;
+  color: white;
+}
+.btn-primary:hover {
+  background: #db2777;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+.btn-secondary {
+  background: #ffffff;
+  color: #6b7280;
+  border: 1.5px solid #e5e7eb;
+}
+.btn-danger {
+  background: transparent;
+  color: #ef4444;
+  border: 1.5px solid transparent;
+}
+.btn-danger:hover {
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+.btn-disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Questions */
+.questionsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f3f4f6;
+}
+.questionsTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0;
+}
+.questionCard {
+  background: #ffffff;
+  border: 1.5px solid #f3f4f6;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  transition: all 0.2s ease;
+  animation: slideIn 0.3s ease;
+}
+.questionCard:hover {
+  border-color: #e5e7eb;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+.questionHeader {
+  background: linear-gradient(135deg, #fef7e0, #fce7f3);
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.questionNumber {
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 0.875rem;
+}
+.questionContent {
+  padding: 24px;
+}
+
+/* Type Selector */
+.typeSelector {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.typeOption {
+  padding: 12px;
+  text-align: center;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background: #ffffff;
+}
+.typeOption:hover {
+  border-color: #f9a8d4;
+  background: #fdf2f8;
+}
+.typeOption.active {
+  border-color: #ec4899;
+  background: linear-gradient(135deg, #fdf2f8, #fef7e0);
+  color: #ec4899;
+}
+
+/* Boolean Options */
+.booleanOptions {
+  display: flex;
+  gap: 16px;
+}
+.radioOption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: #f3f4f6;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1.5px solid transparent;
+}
+.radio-option.selected {
+  background: linear-gradient(135deg, #fdf2f8, #fef7e0);
+  border-color: #ec4899;
+  color: #ec4899;
+}
+
+/* Options List */
+.optionsList {
+  margin-bottom: 16px;
+}
+.optionItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #f3f4f6;
+  border-radius: 12px;
+  border: 1.5px solid transparent;
+  transition: all 0.2s ease;
+  margin-bottom: 12px;
+}
+.optionItem:hover {
+  background: #f9fafb;
+  border-color: #e5e7eb;
+}
+.optionInput {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 4px 0;
+  font-size: 0.875rem;
+  outline: none;
+}
+.optionCheckbox {
+  width: 20px;
+  height: 20px;
+  accent-color: #ec4899;
+}
+
+/* Add Option */
+.addOption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background: transparent;
+  border: 1.5px dashed #e5e7eb;
+  border-radius: 12px;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%;
+  font-size: 0.875rem;
+}
+.addOption:hover {
+  border-color: #f9a8d4;
+  background: #fdf2f8;
+  color: #ec4899;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 48px 24px;
+  color: #9ca3af;
+}
+.emptyIcon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+.emptyTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+/* Submit Section */
+.submitSection {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f3f4f6;
+}
+.submit-btn {
+  background: linear-gradient(135deg, #ec4899, #fbbf24);
+  color: white;
+  padding: 16px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 160px;
+}
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+.submit-text {
+  margin-top: 12px;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.header {
+  background-color: #f8fafc;
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.headerTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.addQuestionBtn {
+  background-color: #3b82f6;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.addQuestionBtn:hover {
+  background-color: #2563eb;
+}
+
+.questionsList {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.questionCard {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.inputGroup {
+  margin-bottom: 0.75rem;
+}
+
+.inputLabel {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.inputField {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+}
+
+.answersList {
+  margin-top: 0.5rem;
+}
+
+.answerItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.removeAnswerBtn {
+  background: none;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+}
+
+.submitBtn {
+  background: linear-gradient(135deg, #ec4899, #fbbf24);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submitBtn:hover {
+  background: linear-gradient(135deg, #d946ef, #facc15);
+}
+
+.emptyState {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280;
+}
+
+.emptyIcon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.emptyTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.card {
+  /* стилі основної обгортки */
+}
+
+.cardHover {
+  /* стилі при наведенні */
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.number {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formLabel {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+}
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .type-selector {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .boolean-options {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .questions-header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+}

@@ -1,0 +1,26 @@
+.typeSelector {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.typeOption {
+  padding: 12px;
+  text-align: center;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background: #ffffff;
+}
+.typeOption:hover {
+  border-color: #f9a8d4;
+  background: #fdf2f8;
+}
+.typeOption.active {
+  border-color: #ec4899;
+  background: linear-gradient(135deg, #fdf2f8, #fef7e0);
+  color: #ec4899;
+}

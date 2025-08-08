@@ -11,6 +11,7 @@ model Quiz {
   id        String     @id @default(uuid())
   title     String
   questions Question[]
+  createdAt DateTime   @default(now())
 }
 
 model Question {

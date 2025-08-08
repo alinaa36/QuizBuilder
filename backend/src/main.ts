@@ -5,6 +5,12 @@ import { BadRequestException, ValidationPipe } from '@nestjs/common';
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
 
+  app.enableCors({
+    origin: 'http://localhost:3001', // дозволити доступ тільки з цього домену
+    methods: 'GET, POST, PUT, DELETE', // дозволити ці методи
+    allowedHeaders: 'Content-Type', // дозволити ці заголовки
+  });
+
   app.useGlobalPipes(
     new ValidationPipe({
       disableErrorMessages: true,
